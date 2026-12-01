@@ -1,0 +1,6 @@
+corpus/
+store/
+__pycache__/
+*.pyc
+*.sqlite
+*.sqlite-*

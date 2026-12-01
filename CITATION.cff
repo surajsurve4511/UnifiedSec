@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use UnifiedSec in your research, security tooling, or software, please cite it using the metadata below."
+title: "UnifiedSec: Modular Python Cybersecurity, Threat Detection, SAST, and SOAR Framework"
+version: 0.1.0
+date-released: 2026-12-01
+authors:
+  - family-names: "Surve"
+    given-names: "Suraj Prakash"
+    alias: "surajsurve4511"
+repository-code: "https://github.com/surajsurve4511/UnifiedSec"
+url: "https://github.com/surajsurve4511/UnifiedSec"
+license: "AGPL-3.0-or-later"
+keywords:
+  - cybersecurity
+  - python-security-framework
+  - threat-detection
+  - isolation-forest
+  - sast
+  - soar
+  - cryptography
+  - asgi-security-middleware
+  - django-security-middleware
+  - network-scanner

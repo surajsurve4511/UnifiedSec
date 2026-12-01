@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# IDE & Agent Metadata
+.vscode/
+.vs/
+.idea/
+.agents/
+
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+
+# Large Archives, Binaries & Copyrighted Study Materials
+archive/
+*.pdf
+*.docx
+*.zip
+*.exe
+knowledge/vector_db/store/
+knowledge/vector_db/corpus/

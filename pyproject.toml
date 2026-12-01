@@ -1,0 +1,76 @@
+[build-system]
+requires = ["setuptools>=61.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unifiedsec"
+version = "0.1.0"
+description = "Free, open-source modular Python cybersecurity framework unifying network scanning, cryptography, ASGI/Django security middleware, AI anomaly detection, SAST, SOAR playbooks, and knowledge indexing."
+readme = "README.md"
+license = {text = "AGPL-3.0-or-later"}
+authors = [{name = "Suraj Prakash Surve"}]
+requires-python = ">=3.10"
+keywords = [
+    "cybersecurity",
+    "security-framework",
+    "sast",
+    "soar",
+    "anomaly-detection",
+    "isolation-forest",
+    "asgi-middleware",
+    "django-middleware",
+    "cryptography",
+    "network-scanner",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Information Technology",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/surajsurve4511/UnifiedSec"
+Repository = "https://github.com/surajsurve4511/UnifiedSec"
+Issues = "https://github.com/surajsurve4511/UnifiedSec/issues"
+
+[project.optional-dependencies]
+network = ["scapy", "python-nmap", "impacket"]
+crypto = ["cryptography", "PyNaCl"]
+pwn = ["pwntools", "keystone-engine"]
+ai = ["scikit-learn", "pandas", "numpy", "fastapi", "uvicorn"]
+middleware = ["fastapi", "starlette", "django", "asgiref"]
+sast = ["bandit"]
+all = [
+    "unifiedsec[network]",
+    "unifiedsec[crypto]",
+    "unifiedsec[pwn]",
+    "unifiedsec[ai]",
+    "unifiedsec[middleware]",
+    "unifiedsec[sast]",
+]
+
+[tool.setuptools]
+packages = [
+    "unifiedsec",
+    "unifiedsec.core",
+    "unifiedsec.network",
+    "unifiedsec.crypto",
+    "unifiedsec.pwn",
+    "unifiedsec.middleware",
+    "unifiedsec.ai",
+    "unifiedsec.knowledge",
+    "unifiedsec.sast",
+    "unifiedsec.soar",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

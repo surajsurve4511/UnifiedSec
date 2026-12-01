@@ -1,0 +1,13 @@
+# Bandit configuration file
+# This is used to ignore certain findings or configure plugins.
+
+# Example: skip B602 (subprocess_popen_with_shell_equals_true) if needed in some specific files, but generally we want to keep it.
+# skips: ['B602']
+
+exclude_dirs:
+  - 'archive'
+  - 'tests'
+  - 'venv'
+
+assert_used:
+  skips: ['*_test.py', '*/test_*.py']
